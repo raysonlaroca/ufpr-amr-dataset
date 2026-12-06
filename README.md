@@ -1,4 +1,4 @@
-# UFPR-AMR Dataset ([Website](https://web.inf.ufpr.br/vri/databases/ufpr-amr/))
+# UFPR-AMR Dataset
 
 This dataset, called UFPR-AMR dataset, contains 2,000 images taken from inside a warehouse of the Energy Company of Paraná (Copel), which directly serves more than 4 million consuming units in the Brazilian state of Paraná. It has been introduced in our JEI paper [[PDF]](./pdfs/laroca2019convolutional.pdf).
 
